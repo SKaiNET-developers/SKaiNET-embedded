@@ -77,6 +77,11 @@ xref:reference:iree-tools-cli.adoc[iree-tools CLI Reference] documents every sub
 
 == Quick Start
 
+[NOTE]
+====
+The commands with `:skainet-apps:skainet-grayscale-cli` on this page belong to the SKaiNET release these pages were written for (0.29.0). Image code has since moved out of SKaiNET core: after SKaiNET 0.68.0 the grayscale CLI lives in https://github.com/SKaiNET-developers/SKaiNET-vision[SKaiNET-vision] as `samples/grayscale-cli`. It converts one image to grayscale and no longer has the `--model`, `--batch`, `--verbose` and StableHLO export options.
+====
+
 [source,bash]
 ----
 # 1. Export StableHLO MLIR from SKaiNET

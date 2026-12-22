@@ -115,6 +115,11 @@ See xref:howto:optimize-hlo.adoc[] for details on each optimization pass.
 
 == Using the Grayscale CLI
 
+[NOTE]
+====
+The commands with `:skainet-apps:skainet-grayscale-cli` on this page belong to the SKaiNET release these pages were written for (0.29.0). Image code has since moved out of SKaiNET core: after SKaiNET 0.68.0 the grayscale CLI lives in https://github.com/SKaiNET-developers/SKaiNET-vision[SKaiNET-vision] as `samples/grayscale-cli`. It converts one image to grayscale and no longer has the `--model`, `--batch`, `--verbose` and StableHLO export options.
+====
+
 The `skainet-grayscale-cli` application provides a ready-to-use pipeline:
 
 [source,bash]

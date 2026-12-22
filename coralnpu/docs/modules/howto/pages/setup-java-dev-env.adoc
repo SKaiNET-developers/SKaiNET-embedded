@@ -187,6 +187,11 @@ dependencies {
 }
 ----
 
+[NOTE]
+====
+`skainet-io-image` is part of SKaiNET core up to 0.68.0 only. Later releases take image input from https://github.com/SKaiNET-developers/SKaiNET-vision[SKaiNET-vision]: `sk.ainet.vision:vision-image` (package `sk.ainet.vision.image`, since 0.1.0, built on core 0.68.0). The grayscale CLI used below moved there too, as `samples/grayscale-cli`, and no longer has the options shown on this page.
+====
+
 === Android-Specific Considerations
 
 JDK Vector API:: Not available on Android. Use `skainet-backend-cpu` with the non-SIMD fallback, or target the `native` Kotlin Multiplatform target for computation-heavy workloads.

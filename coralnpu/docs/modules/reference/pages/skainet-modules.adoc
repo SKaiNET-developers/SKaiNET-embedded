@@ -1,6 +1,11 @@
 = SKaiNET Module Map
 :description: Complete inventory of SKaiNET Kotlin Multiplatform modules, their dependencies, key types, and Gradle coordinates.
 
+[NOTE]
+====
+This map shows SKaiNET as of the release these pages were written for (0.29.0). Of the modules shown, the image and media code has since moved out of core: `skainet-io-image` and the image classes of `skainet-data-media` and `skainet-data-transform` are in https://github.com/SKaiNET-developers/SKaiNET-vision[SKaiNET-vision] (`sk.ainet.vision:vision-image`, `vision-media`, `vision-transform`), `skainet-grayscale-cli` is its sample `samples/grayscale-cli`, and `Audio` / `ChannelLayout` are in SKaiNET-audio (`sk.ainet.audio:audio-media`). SKaiNET 0.68.0 is the last core release that contains them.
+====
+
 == Module Overview
 
 [mermaid]
